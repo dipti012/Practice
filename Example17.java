@@ -13,7 +13,11 @@ public class Example17{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a number :");
+<<<<<<< HEAD
     int a = sc.nextInt();
+=======
+    int num = sc.nextInt();
+>>>>>>> 180ffd9739740777f73d3eedcef21f3f267564bf
     System.out.println("number of a++:" + a++);
     System.out.println("number of a--:" + a--);
 System.out.println("number of --a:" + --a);
