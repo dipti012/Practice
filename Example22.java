@@ -17,6 +17,6 @@
             System.out.println("Enter a price per item");
             double productPrice = sc.nextDouble();
             double totalPrice;
-            double discount = totalPrice 
+            double discount = totalPrice
         }    
 }
