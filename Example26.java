@@ -5,7 +5,7 @@
    //  has scored above 40 in every subject using logical operators.
 import java.util.Scanner;
 public class Example26 {
-    public Static void main(String[] args){
+    public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
                 System.out.println("Enter a marks in sub1:");
         double marks = sc.nextDouble();
@@ -15,7 +15,8 @@ public class Example26 {
         double marks3 = sc.nextDouble();
         double totalMarks = marks+marks1+marks3;
         double averageMarks = totalMarks/3;
-        
+        System.out.println("Total marks:" + totalMarks);
+        System.out.println("Average marks:" + averageMarks);
 
     }    
 }
