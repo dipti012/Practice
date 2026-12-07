@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 //28. **Gross and Net Salary**
 
  //   Accept basic salary. Calculate:
@@ -29,3 +30,8 @@ System.out.println("Net salary:" + netSalary);
         
         }   
          }
+=======
+public class Example27 {
+    
+}
+>>>>>>> b6fc47968777b46fb8d398838e1e8d82ecc24c1a

@@ -30,6 +30,8 @@ import java.util.Scanner;
 
             }
         
+<<<<<<< HEAD
+=======
     
 
 
@@ -37,3 +39,4 @@ import java.util.Scanner;
 
 
 ````
+>>>>>>> 7a840d69e5fedb35c76a0917e03e5e865ab8e054
